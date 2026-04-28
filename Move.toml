@@ -1,0 +1,26 @@
+[package]
+name = "EmpireOfMinds"
+version = "1.0.0"
+authors = []
+
+[addresses]
+eom = "0x86922148f12b6109ae598f0ea4418898d1014362304888425abaabfddb7ae985"
+
+[dev-addresses]
+
+[dependencies.SupraFramework]
+git = "https://github.com/Entropy-Foundation/aptos-core.git"
+rev = "dev"
+subdir = "aptos-move/framework/supra-framework"
+
+[dependencies.AptosTokenObjects]
+git = "https://github.com/Entropy-Foundation/aptos-core.git"
+rev = "dev"
+subdir = "aptos-move/framework/aptos-token-objects"
+
+[dependencies.core]
+git = "https://github.com/Entropy-Foundation/dora-interface"
+subdir = "supra/testnet/core"
+rev = "master"
+
+[dev-dependencies]
